@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ольга Пачесна — документи</title>
+<meta name="description" content="Документи Ольги Пачесної у відкритому доступі">
+<style>
+  :root {
+    --bg: #faf8f5;
+    --card: #ffffff;
+    --text: #1d1b18;
+    --muted: #6b665e;
+    --line: #e6e1d8;
+    --accent: #7a4b2a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513;
+      --card: #201e1b;
+      --text: #f1ede6;
+      --muted: #a39d93;
+      --line: #34312c;
+      --accent: #d9a273;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 72px 16px 48px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .lead { color: var(--muted); margin: 0 0 40px; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  a.doc {
+    display: block;
+    padding: 20px 22px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    color: inherit;
+    text-decoration: none;
+    transition: border-color .15s;
+  }
+  a.doc:hover, a.doc:focus-visible { border-color: var(--accent); }
+  .doc-title { font-weight: 600; font-size: 19px; }
+  .doc-title::after { content: " →"; color: var(--accent); }
+  .doc-text { color: var(--muted); margin-top: 4px; font-size: 15px; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 56px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Ольга Пачесна</h1>
+  <p class="lead">Документи у відкритому доступі</p>
+  <ul>
+    <li>
+      <a class="doc" href="/rodovid/">
+        <div class="doc-title">Родовід</div>
+        <div class="doc-text">Родини Пачесних, Спинатій і Корой: дерево, архівні документи, історії рідних</div>
+      </a>
+    </li>
+  </ul>
+  <footer>pachesni.com</footer>
+</main>
+</body>
+</html>
